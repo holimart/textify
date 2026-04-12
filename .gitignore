@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+
+# Packaging
+*.egg-info/
+dist/
+build/
+
+# Virtualenv / local env
+.venv/
+.env
+
+# Tool caches
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+
+# Editor/OS
+.DS_Store
+.idea/
+.vscode/
+
+# textify outputs (when running against a workspace)
+.textify-cache.sqlite
+textify-report.json
+*.txt.failed
